@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "jsedn": "0.4.1",
-    "solc": "0.8.21",
+    "solc": "0.8.19",
     "truffle": "5.11.5",
     "truffle-plugin-verify": "^0.6.7"
   },
