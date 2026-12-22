@@ -15,7 +15,7 @@ jobs:
       ETHLANCE_ENV: qa
     services:
       ipfs-daemon:
-        image: district0x/ipfs-daemon:latest
+        image: ipfs/kubo:v0.43.1
       postgres:
         image: postgres:latest
         ports:
